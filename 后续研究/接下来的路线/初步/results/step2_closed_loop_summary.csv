@@ -1,0 +1,13 @@
+﻿scenario,mode,e2e_aoi_s,avg_queue_veh,avg_delay_s,throughput_veh,mean_P_tx
+peak_asym,Fixed-Timing,360.5,19.58,53.03,781.8,0.0
+peak_asym,TSP-FixedTX,40.49,19.3,52.31,780.8,0.65
+peak_asym,AGE-FixedTX-Realtime,40.36,18.38,49.94,783.0,0.65
+peak_asym,AGE-AdaptiveTX-Realtime,27.12,18.39,49.95,783.0,0.597
+incident_surge,Fixed-Timing,360.5,17.9,45.79,788.9,0.0
+incident_surge,TSP-FixedTX,40.84,17.38,44.06,797.2,0.65
+incident_surge,AGE-FixedTX-Realtime,39.89,15.27,38.49,808.4,0.65
+incident_surge,AGE-AdaptiveTX-Realtime,27.91,15.23,38.36,808.9,0.612
+normal_mixed,Fixed-Timing,360.5,10.35,27.39,854.3,0.0
+normal_mixed,TSP-FixedTX,43.13,9.66,25.72,856.8,0.65
+normal_mixed,AGE-FixedTX-Realtime,42.03,9.18,24.57,862.7,0.65
+normal_mixed,AGE-AdaptiveTX-Realtime,28.44,9.17,24.54,862.7,0.623

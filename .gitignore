@@ -1,0 +1,30 @@
+# Office / WPS 临时锁文件（切勿提交）
+~$*
+~WRL*.tmp
+*.tmp
+*.bak
+
+# Python 字节码与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# MATLAB 自动备份文件
+*.asv
+*.m~
+
+# IDE 与系统杂项
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# 本地 AI 会话历史日志（无需同步给队友）
+.workbuddy/
+.gemini/

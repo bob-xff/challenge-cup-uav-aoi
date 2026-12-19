@@ -1,0 +1,88 @@
+{
+ "note": "旧=scenes_osm.json 信号灯簇；新=scenes_cross.json 标准十字路口",
+ "weighted_trigger": {
+  "旧": 22,
+  "新": 24
+ },
+ "feasible": {
+  "旧": {
+   "AGE": 24,
+   "EQ": 21,
+   "LAF": 17,
+   "IDX": 7,
+   "MPC": 23
+  },
+  "新": {
+   "AGE": 20,
+   "EQ": 21,
+   "LAF": 12,
+   "IDX": 12,
+   "MPC": 23
+  }
+ },
+ "violations_eta17": {
+  "旧": {
+   "AGE": 301,
+   "EQ": 464,
+   "LAF": 659,
+   "IDX": 842,
+   "MPC": 204
+  },
+  "新": {
+   "AGE": 257,
+   "EQ": 335,
+   "LAF": 487,
+   "IDX": 320,
+   "MPC": 112
+  }
+ },
+ "age_vs_eq_aaoi_mean_pct": {
+  "旧": -6.977,
+  "新": -7.522
+ },
+ "age_not_worse_than_eq": {
+  "旧": 34,
+  "新": 32
+ },
+ "total_cases": 35,
+ "T_eq": {
+  "旧": {
+   "foshan4": 57.0,
+   "shenzhen4": 47.7,
+   "shenzhen6": 80.1,
+   "hangzhou4": 178.6,
+   "beijing6": 106.1,
+   "nanjing5": 161.2,
+   "tianjin4": 56.4
+  },
+  "新": {
+   "foshan4": 88.5,
+   "shenzhen4": 68.0,
+   "shenzhen6": 219.9,
+   "hangzhou4": 145.9,
+   "beijing6": 277.7,
+   "nanjing5": 201.4,
+   "tianjin4": 85.5
+  }
+ },
+ "gap_ratio": {
+  "旧": {
+   "foshan4": 6.58,
+   "shenzhen4": 3.64,
+   "shenzhen6": 5.35,
+   "hangzhou4": 3.53,
+   "beijing6": 7.07,
+   "nanjing5": 14.76,
+   "tianjin4": 5.57
+  },
+  "新": {
+   "foshan4": 1.04,
+   "shenzhen4": 1.08,
+   "shenzhen6": 8.59,
+   "hangzhou4": 3.68,
+   "beijing6": 3.75,
+   "nanjing5": 7.95,
+   "tianjin4": 5.13
+  }
+ }
+}

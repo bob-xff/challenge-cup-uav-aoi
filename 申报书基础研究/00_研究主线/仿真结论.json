@@ -1,0 +1,65 @@
+{
+ "T_eq": 90.18,
+ "A_max_A": [
+  99.2,
+  112.73,
+  144.29,
+  103.71
+ ],
+ "A_max_B": [
+  79.57,
+  113.34,
+  161.44,
+  229.96
+ ],
+ "case_A": {
+  "n_cand": 181,
+  "n_feasible": 1,
+  "n_pareto": 16,
+  "tsp": {
+   "seq": "0-1-2-3",
+   "ratio": 0.9091,
+   "W_AAoI": 45.09,
+   "AAoI": 45.09,
+   "P_bar": 126.991,
+   "feasible": 1,
+   "sim_AAoI": 45.091,
+   "sim_V": 0
+  },
+  "age": {
+   "seq": "0-1-2-3",
+   "ratio": 0.9091,
+   "W_AAoI": 45.09,
+   "AAoI": 45.09,
+   "P_bar": 126.991,
+   "feasible": 1,
+   "sim_AAoI": 45.091,
+   "sim_V": 0
+  }
+ },
+ "case_B": {
+  "n_cand": 181,
+  "n_feasible": 2,
+  "n_pareto": 15,
+  "tsp": {
+   "seq": "0-1-2-3",
+   "ratio": 1.1333,
+   "W_AAoI": 45.09,
+   "AAoI": 45.09,
+   "P_bar": 126.991,
+   "feasible": 0,
+   "sim_AAoI": 45.091,
+   "sim_V": 45
+  },
+  "age": {
+   "seq": "0-1-2-3",
+   "ratio": 1.1333,
+   "W_AAoI": 45.09,
+   "AAoI": 45.09,
+   "P_bar": 126.991,
+   "feasible": 0,
+   "sim_AAoI": 45.091,
+   "sim_V": 45
+  }
+ }
+}

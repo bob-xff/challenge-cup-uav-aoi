@@ -1,0 +1,19 @@
+# 默认文本自动换行规范，确保 Windows / macOS 队友协同不乱行尾
+* text=auto eol=lf
+
+# 代码与文档明确为 UTF-8 LF 文本
+*.py text eol=lf
+*.m text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.html text eol=lf
+
+# 二进制交付物与影像数据禁止自动换行转换
+*.docx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
